@@ -2,9 +2,8 @@
 
 ### Rinkeby
 
-Pandora = 0x58e66b79928cfb362b53c185a6a1fded882bb07d
-
-PandoraMarket = 0x6142029abb21ef2e0bffde8d43f15c64f3750fe6
+Pandora = 0x9f301cfd1217fd60e4244a12b1edffe458e8b9bd  
+PandoraMarket = 0xaff19fee75b1443b41f0acbf54c83e2dab57eb82  
 
 ### RSK testnet
 
